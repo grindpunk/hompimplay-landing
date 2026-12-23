@@ -23,5 +23,6 @@ class AppServiceProvider extends ServiceProvider
         // Force HTTPS in production environment
         if (app()->environment('production')) {
             URL::forceScheme('https');
+        }
     }
 }
