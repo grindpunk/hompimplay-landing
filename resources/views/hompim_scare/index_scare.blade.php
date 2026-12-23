@@ -1,7 +1,7 @@
 @extends('layouts.default')
 
 @section('title')
-    Hahaa Rumah Hantu Bandung | HomPim Scare
+    Rumah Hantu Bandung | HomPim Scare
 @endsection
 
 @section('meta_description')
