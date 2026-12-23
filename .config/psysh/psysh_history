@@ -1,0 +1,4 @@
+_HiStOrY_V2_
+use\040Illuminate\134Support\134Facades\134Schema;\012echo\040implode(',\040',\040Schema::getColumnListing('user_affiliator'));
+route('api.admin.articles.index');
+exit

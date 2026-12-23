@@ -1,0 +1,14 @@
+{
+  "socketPath": "/tmp/mcp-kWnh01/mcp.sock",
+  "scheme": "unix",
+  "headers": {
+    "Authorization": "Nonce f53b66fc-8b33-418f-ba36-aa3d6e3752da"
+  },
+  "pid": 1388436,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1797998404656,
+  "workspaceFolders": [
+    "/var/www/info.hompimplay.id"
+  ],
+  "isTrusted": true
+}
