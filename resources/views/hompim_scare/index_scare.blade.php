@@ -5,7 +5,7 @@
 @endsection
 
 @section('meta_description')
-    Rumah hantu di Bandung dengan cerita misteri pembunuhan 1997. Telusuri rumah, kumpulkan petunjuk, dan pesan tiket HomPim Scare di HomPim Play.
+    Rumah hantu di Bandung dengan cerita misteri berlatar tahun 1997. Telusuri rumah, kumpulkan petunjuk, dan pesan tiket HomPim Scare di HomPim Play.
 @endsection
 
 @section('meta_keywords')
@@ -1302,8 +1302,8 @@
                  alt="HomPim Scare Beyond The Fear"
                  class="scare-hero-crest"
                  loading="eager">
-            <h1 class="scare-hero-title glitch-text" data-text="BEYOND THE FEAR">
-                BEYOND <span>THE FEAR</span>
+            <h1 class="scare-hero-title glitch-text" data-text="RUMAH HANTU">
+                RUMAH <span>HANTU</span>
             </h1>
             <p class="scare-hero-sub">
                 Sebuah pengalaman yang akan menguji keberanianmu. Tidak semua yang masuk mampu melupakan apa yang mereka lihat.
@@ -1476,7 +1476,7 @@
                     <h2 class="scare-heading">INI BUKAN SEKADAR PERMAINAN. INI ADALAH MIMPI BURUK TERBURUKMU..</h2>
                     <p class="story-case-title">Lima Jenazah, Satu Rumah, Pelaku Belum Terungkap</p>
                     <p class="story-narrative">
-                        Minggu, 11 Mei 1997, warga Kabupaten Bandung mencium bau menyengat dari sebuah rumah. Polisi menemukan lima korban: ayah, ibu, dan tiga anak. Beberapa hari kemudian, koran memberitakan hal yang sama: pelaku belum diketahui dan motifnya masih gelap.
+                        Minggu, 11 Mei 1997, warga Kabupaten Bandung mencium bau menyengat dari sebuah rumah. Polisi menemukan korban satu keluarga. Beberapa hari kemudian, koran memberitakan hal yang sama: pelaku belum diketahui dan motifnya masih gelap.
                     </p>
                     <p class="story-narrative">
                         Sekarang rumah itu terbuka untukmu. Garis polisi masih terpasang, dan setiap ruangan menyimpan petunjuk yang belum selesai dibaca.
@@ -1569,7 +1569,7 @@
                     </button>
                     <div class="faq-panel" style="max-height: 220px;">
                         <div class="faq-answer">
-                            Rumah hantu di HomPim Play, Bandung, dengan cerita kasus pembunuhan satu keluarga pada 1997.
+                            Rumah hantu di HomPim Play, Bandung, dengan cerita kasus misterius yang menimpa satu keluarga pada 1997.
                         </div>
                     </div>
                 </div>
