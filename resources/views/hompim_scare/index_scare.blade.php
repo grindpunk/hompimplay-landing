@@ -848,7 +848,7 @@
             font-size: 16px;
         }
 
-        .pillar-item h4 {
+        .pillar-item h3 {
             font-family: var(--font-display);
             font-size: 15px;
             font-weight: 700;
@@ -1489,21 +1489,21 @@
                         <div class="pillar-item">
                             <div class="pillar-icon"><i class="fa-solid fa-house-chimney-crack"></i></div>
                             <div>
-                                <h4>Lingkungan Horor yang Mencekam</h4>
+                                <h3>Lingkungan Horor yang Mencekam</h3>
                                 <p>Detail ruangan era 1997, pencahayaan minim, dan tata suara sinematik yang menekan psikologis.</p>
                             </div>
                         </div>
                         <div class="pillar-item">
                             <div class="pillar-icon"><i class="fa-solid fa-mask"></i></div>
                             <div>
-                                <h4>Aktor Horor Profesional</h4>
+                                <h3>Aktor Horor Profesional</h3>
                                 <p>Aktor terlatih dengan koreografi teror presisi untuk menghadirkan ketegangan yang terasa nyata.</p>
                             </div>
                         </div>
                         <div class="pillar-item">
                             <div class="pillar-icon"><i class="fa-solid fa-skull"></i></div>
                             <div>
-                                <h4> Pengalaman yang Tidak Akan Terlupakan</h4>
+                                <h3> Pengalaman yang Tidak Akan Terlupakan</h3>
                                 <p>Bukan sekadar rumah hantu biasa—setiap langkah adalah bagian dari investigasi yang mencekam.</p>
                             </div>
                         </div>
