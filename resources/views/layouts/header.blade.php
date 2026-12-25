@@ -142,7 +142,7 @@
                                         <ul class="submenu mega-sub-menu-01">
                                             <li><a class="@if(Request::is('jungle') || Request::is('jungle/*')) active @endif" href="{{url('/jungle')}}">Hompim Jungle</a></li>
                                             <li><a class="@if(Request::is('city') || Request::is('city/*')) active @endif" href="{{url('/city')}}">Hompim City</a></li>
-                                            {{-- <li><a class="@if(Request::is('scare') || Request::is('scare/*')) active @endif" href="{{url('/scare')}}">Hompim Scare</a></li> --}}
+                                            <li><a class="@if(Request::is('scare') || Request::is('scare/*')) active @endif" href="{{url('/scare')}}">Hompim Scare</a></li>
                                             <!-- <li><a class="@if(Request::is('planet') || Request::is('planet/*')) active @endif" href="{{url('/planet')}}">Hompim Planet</a></li> -->
                                         </ul>
                                     </li>
@@ -289,7 +289,7 @@
                         <li><a class="@if(Request::is('kisah-bukit-strawberry') || Request::is('kisah-bukit-strawberry/*')) active @endif" href="{{url('/kisah-bukit-strawberry')}}">Kisah Bukit Strawberry</a></li>
                         <li><a class="@if(Request::is('jungle') || Request::is('jungle/*')) active @endif" href="{{url('/jungle')}}">Hompim Jungle</a></li>
                         <li><a class="@if(Request::is('city') || Request::is('city/*')) active @endif" href="{{url('/city')}}">Hompim City</a></li>
-                        {{-- <li><a class="@if(Request::is('scare') || Request::is('scare/*')) active @endif" href="{{url('/scare')}}">Hompim Scare</a></li> --}}
+                        <li><a class="@if(Request::is('scare') || Request::is('scare/*')) active @endif" href="{{url('/scare')}}">Hompim Scare</a></li>
                         <!-- <li><a class="@if(Request::is('planet') || Request::is('planet/*')) active @endif" href="{{url('/planet')}}">Hompim Planet</a></li> -->
                         <!-- <li><a class="@if(Request::is('store') || Request::is('store/*')) active @endif" href="{{url('/store')}}">Hompim Store</a></li> -->
                         <!-- <li><a class="@if(Request::is('mart') || Request::is('mart/*')) active @endif" href="{{url('/mart')}}">Hompim Mart</a></li> -->
