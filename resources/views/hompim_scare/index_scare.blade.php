@@ -1593,7 +1593,7 @@
                     </button>
                     <div class="faq-panel">
                         <div class="faq-answer">
-                            Mulai Rp [xx.xxx] per orang. Ada paket grup.
+                            Mulai Rp 30.000 per orang dan tersedia paket grup.
                         </div>
                     </div>
                 </div>
@@ -1605,7 +1605,9 @@
                     </button>
                     <div class="faq-panel">
                         <div class="faq-answer">
-                            [xx] tahun. Anak di bawah [xx] tahun wajib didampingi orang dewasa.
+                            Regulasi:
+                            Usia 13 Tahun ke Atas, jika kurang dari 13 tahun wajib tanda tangan surat perjanjian.
+                            Tidak memiliki riwayat penyakit jantung, asma, sesak nafas, panic attack atau anxiety
                         </div>
                     </div>
                 </div>
