@@ -1654,21 +1654,6 @@
     </section>
 
 </main>
-
-{{-- Lightbox Modal --}}
-<div class="scare-lightbox" id="scareLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
-    <div class="scare-lightbox-dialog">
-        <button type="button" class="scare-lightbox-close" id="lightboxClose" aria-label="Tutup galeri">&times;</button>
-        <div class="scare-lightbox-stage" id="lightboxStage"></div>
-        <div class="scare-lightbox-caption">
-            <div>
-                <span class="scare-eyebrow" id="lightboxCode" style="margin-bottom: 6px;"></span>
-                <h3 class="scare-heading" id="lightboxTitle" style="font-size: 20px; margin-bottom: 6px;"></h3>
-                <p id="lightboxDesc" style="margin: 0; color: #bdb6ac; font-size: 14px;"></p>
-            </div>
-        </div>
-    </div>
-</div>
 @endsection
 
 @section('scripts')
