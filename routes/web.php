@@ -33,7 +33,7 @@ Route::get('/auth/google/callback', [GoogleController::class, 'callback']);
 Route::post('/logout', [LogoutController::class, 'logout'])->name('logout');
 
 //promo
-Route::get('/promo', [HomeController::class, 'index_promo']);
+// Route::get('/promo', [HomeController::class, 'index_promo']);
 Route::get('/promo-birthday', [HomeController::class, 'index_promo_birthday']);
 
 //sitemap
