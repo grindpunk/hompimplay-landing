@@ -400,6 +400,11 @@ class HomeController extends Controller
         return view ('coming_soon');
     }
 
+    public function index_voucher(Request $request)
+    {
+        return view ('voucher');
+    }
+
     public function index_promo(Request $request)
     {
         return view ('promo');
