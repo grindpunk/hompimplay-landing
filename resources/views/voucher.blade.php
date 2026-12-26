@@ -479,8 +479,15 @@
       });
 
       function kotak(kelas, judul, ket) {
-        $('hasil').innerHTML = ' < div class = "state ' + kelas + '" > ' + judul + ' < small > < /small> < /div>';
-        $('hasil').querySelector('small').textContent = ket;
+        const box = document.createElement('div');
+        box.className = 'state ' + kelas;
+        box.textContent = judul;
+
+        const small = document.createElement('small');
+        small.textContent = ket;
+        box.appendChild(small);
+
+        $('hasil').replaceChildren(box);
       }
 
       function tampilkan(hasil) {
@@ -606,6 +613,6 @@
         status: 'error'
       }));
     </script>
-    
+
   </body>
 </html>
